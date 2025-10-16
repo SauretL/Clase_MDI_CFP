@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Sauret\\Programaci\u00F3n\\CFP6\\Programacion Orientada a Objetos\\Windows Forms\\3CursoMDI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31AB4842-5B53-4A1B-B6D5-97F6D633062B}|CursoMDI\\CursoMDI.csproj|d:\\sauret\\programaci\u00F3n\\cfp6\\programacion orientada a objetos\\windows forms\\3cursomdi\\cursomdi\\menudeusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31AB4842-5B53-4A1B-B6D5-97F6D633062B}|CursoMDI\\CursoMDI.csproj|solutionrelative:cursomdi\\menudeusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31AB4842-5B53-4A1B-B6D5-97F6D633062B}|CursoMDI\\CursoMDI.csproj|D:\\Sauret\\Programaci\u00F3n\\CFP6\\Programacion Orientada a Objetos\\Windows Forms\\3CursoMDI\\cursomdi\\menudeusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31AB4842-5B53-4A1B-B6D5-97F6D633062B}|CursoMDI\\CursoMDI.csproj|solutionrelative:cursomdi\\menudeusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31AB4842-5B53-4A1B-B6D5-97F6D633062B}|CursoMDI\\CursoMDI.csproj|D:\\Sauret\\Programaci\u00F3n\\CFP6\\Programacion Orientada a Objetos\\Windows Forms\\3CursoMDI\\cursomdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31AB4842-5B53-4A1B-B6D5-97F6D633062B}|CursoMDI\\CursoMDI.csproj|solutionrelative:cursomdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31AB4842-5B53-4A1B-B6D5-97F6D633062B}|CursoMDI\\CursoMDI.csproj|d:\\sauret\\programaci\u00F3n\\cfp6\\programacion orientada a objetos\\windows forms\\3cursomdi\\cursomdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31AB4842-5B53-4A1B-B6D5-97F6D633062B}|CursoMDI\\CursoMDI.csproj|solutionrelative:cursomdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Sauret\\Programaci\u00F3n\\CFP6\\Programacion Orientada a Objetos\\Windows Forms\\3CursoMDI\\CursoMDI\\Form1.cs",
+              "RelativeDocumentMoniker": "CursoMDI\\Form1.cs",
+              "ToolTip": "D:\\Sauret\\Programaci\u00F3n\\CFP6\\Programacion Orientada a Objetos\\Windows Forms\\3CursoMDI\\CursoMDI\\Form1.cs",
+              "RelativeToolTip": "CursoMDI\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T00:14:20.956Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuDeUsuario.cs",
+              "DocumentMoniker": "D:\\Sauret\\Programaci\u00F3n\\CFP6\\Programacion Orientada a Objetos\\Windows Forms\\3CursoMDI\\CursoMDI\\MenuDeUsuario.cs",
+              "RelativeDocumentMoniker": "CursoMDI\\MenuDeUsuario.cs",
+              "ToolTip": "D:\\Sauret\\Programaci\u00F3n\\CFP6\\Programacion Orientada a Objetos\\Windows Forms\\3CursoMDI\\CursoMDI\\MenuDeUsuario.cs",
+              "RelativeToolTip": "CursoMDI\\MenuDeUsuario.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T00:47:12.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuDeUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Sauret\\Programaci\u00F3n\\CFP6\\Programacion Orientada a Objetos\\Windows Forms\\3CursoMDI\\CursoMDI\\MenuDeUsuario.cs",
+              "RelativeDocumentMoniker": "CursoMDI\\MenuDeUsuario.cs",
+              "ToolTip": "D:\\Sauret\\Programaci\u00F3n\\CFP6\\Programacion Orientada a Objetos\\Windows Forms\\3CursoMDI\\CursoMDI\\MenuDeUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CursoMDI\\MenuDeUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T00:12:04.285Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Sauret\\Programaci\u00F3n\\CFP6\\Programacion Orientada a Objetos\\Windows Forms\\3CursoMDI\\CursoMDI\\Form1.cs",
+              "RelativeDocumentMoniker": "CursoMDI\\Form1.cs",
+              "ToolTip": "D:\\Sauret\\Programaci\u00F3n\\CFP6\\Programacion Orientada a Objetos\\Windows Forms\\3CursoMDI\\CursoMDI\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CursoMDI\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T00:00:39.981Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
